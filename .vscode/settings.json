@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+  "python.analysis.extraPaths": ["${workspaceFolder}/backend"],
+  "typescript.tsdk": "frontend/node_modules/typescript/lib",
+  "files.eol": "\n",
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}
